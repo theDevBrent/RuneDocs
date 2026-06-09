@@ -1,1 +1,14 @@
 build/
+
+# Executable artifacts
+*.exe
+*.com
+*.bat
+*.cmd
+*.msi
+*.app
+*.AppImage
+
+RuneDocs
+
+.DS_Store
